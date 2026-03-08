@@ -1,0 +1,9 @@
+[project]
+name = "backtester"
+version = "0.1.0"
+description = "Production-quality event-driven backtesting engine"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["backtester/tests"]
+pythonpath = ["."]
